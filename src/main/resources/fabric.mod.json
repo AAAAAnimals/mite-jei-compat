@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "mite_jei_compat",
+  "version": "1.1.0",
+  "name": "MITE Mod Registry Compatibility",
+  "description": "JEI fuel registry and Jade optional-target compatibility for MITE's removed vanilla content. Does not restore removed entries.",
+  "environment": "client",
+  "mixins": [
+    "mite_jei_compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "mite": "*"
+  },
+  "suggests": {
+    "jei": ">=31.0.0.5",
+    "jade": ">=26.3.5"
+  },
+  "authors": [
+    "Animal"
+  ],
+  "license": "LicenseRef-Animal-Noncommercial",
+  "contact": {
+    "sources": "https://github.com/AAAAAnimals/mite-jei-compat",
+    "homepage": "https://github.com/AAAAAnimals/mite-jei-compat",
+    "issues": "https://github.com/AAAAAnimals/mite-jei-compat/issues"
+  }
+}

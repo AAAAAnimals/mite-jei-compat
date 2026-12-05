@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.miteinfo.jeicompat.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "com.miteinfo.jeicompat.CompatMixinPlugin",
+  "client": [
+    "FuelRegistryMixin",
+    "JadeTargetOperationsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
